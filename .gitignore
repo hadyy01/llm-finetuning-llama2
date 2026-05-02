@@ -1,0 +1,5 @@
+dolly-processed/
+falcon-180b-lora-fa/
+__pycache__/
+*.pyc
+.env
